@@ -1,0 +1,366 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* ===== RESET ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter', sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* ===== BODY ===== */
+
+body{
+    background:#0a0a0a;
+    color:#f5f5f5;
+    line-height:1.7;
+    overflow-x:hidden;
+    position:relative;
+}
+
+/* ===== FUNDO ANIMADO ===== */
+
+body::before{
+    content:"";
+    position:fixed;
+    width:800px;
+    height:800px;
+
+    background:radial-gradient(
+        circle,
+        rgba(168,85,247,0.35),
+        transparent 70%
+    );
+
+    top:-250px;
+    left:-250px;
+
+    filter:blur(100px);
+
+    animation:blob1 18s ease-in-out infinite alternate;
+
+    z-index:-2;
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    width:900px;
+    height:900px;
+
+    background:radial-gradient(
+        circle,
+        rgba(124,58,237,0.25),
+        transparent 70%
+    );
+
+    bottom:-300px;
+    right:-250px;
+
+    filter:blur(120px);
+
+    animation:blob2 22s ease-in-out infinite alternate;
+
+    z-index:-2;
+}
+
+/* ===== HERO ===== */
+
+header{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+
+    background:
+    radial-gradient(
+        circle at center,
+        rgba(168,85,247,.10),
+        transparent 55%
+    );
+}
+
+.hero h1{
+    font-size:5rem;
+    font-weight:800;
+    margin-bottom:15px;
+}
+
+.hero span{
+    color:#a855f7;
+}
+
+.hero p{
+    max-width:750px;
+    margin:auto;
+    color:#b4b4b4;
+    font-size:1.2rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:35px;
+    padding:14px 35px;
+
+    background:#a855f7;
+    color:white;
+
+    text-decoration:none;
+    border-radius:12px;
+
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+    background:#9333ea;
+
+    box-shadow:
+    0 0 20px rgba(168,85,247,.5);
+}
+
+/* ===== SECTIONS ===== */
+
+section{
+    padding:100px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2.8rem;
+    font-weight:700;
+}
+
+/* ===== SOBRE ===== */
+
+.about{
+    display:grid;
+    grid-template-columns:300px 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.profile{
+    width:280px;
+    height:280px;
+    border-radius:50%;
+
+    background:linear-gradient(
+        135deg,
+        #7c3aed,
+        #a855f7
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:90px;
+    font-weight:800;
+
+    margin:auto;
+
+    box-shadow:
+    0 0 40px rgba(168,85,247,.4);
+}
+
+.card{
+    background:rgba(17,17,17,.8);
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    padding:35px;
+    border-radius:20px;
+}
+
+.card p{
+    color:#cfcfcf;
+}
+
+/* ===== SKILLS ===== */
+
+.skills{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.skill{
+    background:rgba(17,17,17,.8);
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:20px;
+    padding:30px;
+
+    text-align:center;
+
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:translateY(-8px);
+
+    border-color:#a855f7;
+
+    box-shadow:
+    0 0 25px rgba(168,85,247,.2);
+}
+
+.skill img{
+    width:65px;
+    height:65px;
+    margin-bottom:20px;
+}
+
+.skill h3{
+    margin-bottom:10px;
+    font-size:1.3rem;
+}
+
+.skill p{
+    color:#b4b4b4;
+}
+
+/* ===== BOTÃO GITHUB ===== */
+
+.github-btn{
+    display:inline-block;
+    margin-top:18px;
+
+    text-decoration:none;
+    color:white;
+
+    background:#a855f7;
+
+    padding:10px 20px;
+
+    border-radius:10px;
+
+    transition:.3s;
+    font-weight:600;
+}
+
+.github-btn:hover{
+    background:#9333ea;
+
+    box-shadow:
+    0 0 20px rgba(168,85,247,.5);
+}
+
+/* ===== HOBBIES ===== */
+
+.hobbies{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.hobby{
+    background:rgba(17,17,17,.8);
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:15px;
+
+    padding:25px;
+    text-align:center;
+
+    transition:.3s;
+}
+
+.hobby:hover{
+    transform:translateY(-5px);
+
+    border-color:#a855f7;
+
+    box-shadow:
+    0 0 20px rgba(168,85,247,.2);
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+    text-align:center;
+    padding:40px;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    color:#888;
+}
+
+strong{
+    color:#a855f7;
+}
+
+/* ===== ANIMAÇÕES ===== */
+
+@keyframes blob1{
+
+    0%{
+        transform:translate(0,0) scale(1);
+    }
+
+    50%{
+        transform:translate(120px,80px) scale(1.2);
+    }
+
+    100%{
+        transform:translate(-50px,150px) scale(0.9);
+    }
+}
+
+@keyframes blob2{
+
+    0%{
+        transform:translate(0,0) scale(1);
+    }
+
+    50%{
+        transform:translate(-150px,-80px) scale(1.1);
+    }
+
+    100%{
+        transform:translate(100px,-180px) scale(0.9);
+    }
+}
+
+/* ===== RESPONSIVO ===== */
+
+@media(max-width:900px){
+
+    .about{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .profile{
+        width:220px;
+        height:220px;
+        font-size:70px;
+    }
+
+    section{
+        padding:80px 8%;
+    }
+}
